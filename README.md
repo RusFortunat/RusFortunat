@@ -1,4 +1,29 @@
 ## Howdy!👋 Welcome to my GitHub page!
+Software and Data Engineer with strong interest in distributed systems and AI
+
+🎓 PhD in Physics @ Virginia Tech, USA (2021)
+
+### 🛠 Tech Stack
+
+**Languages**: Java · Python · TypeScript · SQL · HCL · C++
+
+**Data Engineering**: ETL · dbt · Airflow · PostgreSQL · Oracle · AWS Step Functions · Lakekeeper
+
+**AI/ML**: PyTorch · TensorFlow · Deep Reinforcement Learning
+
+**Backend & Messaging**: Spring Boot · FastAPI · Liquibase · Kafka · RabbitMQ
+
+**Cloud & DevOps**: AWS Certified Developer — Associate ([DVA-C02](1drv.ms/b/c/d0f04742887e29ae/IQAK7jt3iGg9QZ8nc2wqXFWHAQU99mZEg3EFzuSfsUDXtRA?e=nHHfcE)) · Terraform · CDK · Docker · Gitlab CI/CD  
+
+### 📌 Featured Projects
+
+- [**Intelligent Asteroid Shooter**](https://github.com/RusFortunat/Intelligent-Asteroids-Shooter): used evolutionary algorithms to train a neural network that controls spaceship to survive in asteroid field
+- [**Number guesser with AI**](https://github.com/RusFortunat/NumberGuessingWithAI): wrote my own neural network forward- and backwardpropagation in C++, trained the digits recognition with MNIST dataset (LeCun et al. 1999), and used the network to guess user's drawn input
+
+### 📫 Reach me
+- LinkedIn: [ruslan-mukhamadiarov](https://www.linkedin.com/in/ruslan-mukhamadiarov/)
+- Email: ruslan.mukhamadiarov@gmail.com
+
 
 The koi fishy size & prowess reflects my activity here. Credit goes to [yalongwastaken](https://github.com/yalongwastaken/git-koi/tree/main).
 
