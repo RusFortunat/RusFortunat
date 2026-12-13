@@ -1,5 +1,5 @@
 ## Howdy!👋 Welcome to my GitHub page!
-Software and Data Engineer with strong interest in AI and distributed systems
+I am a Software and Data Engineer with interest in AI Engineering and strong academic background.
 
 🎓 PhD in Physics @ Virginia Tech, USA (2021)
 
