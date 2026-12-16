@@ -19,13 +19,12 @@ I am a backend engineer who builds data platforms in Berlin. At DKSR I work on a
 | [Java&nbsp;neural&nbsp;net&nbsp;from&nbsp;scratch](https://github.com/RusFortunat/java_ML_library) | My very own neural network with backprop, AdamW, multi-threaded training, gradient-check tests, and 99.15% on MNIST |
 | [Intelligent&nbsp;Asteroids&nbsp;Shooter](https://github.com/RusFortunat/Intelligent-Asteroids-Shooter) | JavaFX game with a neural-net pilot trained by an evolutionary algorithm |
 
-### Research
+### 🔬 Research
 
 [Controlling dynamics of stochastic systems with deep RL](https://arxiv.org/abs/2502.18111) and
 [code](https://github.com/RusFortunat/coalescence_w_deepRL)
 
-[LinkedIn](https://www.linkedin.com/in/ruslan-mukhamadiarov/)
-
+---
 
 The koi fishy size & prowess reflects my activity here. Credit goes to [yalongwastaken](https://github.com/yalongwastaken/git-koi/tree/main).
 
