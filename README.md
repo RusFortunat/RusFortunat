@@ -1,28 +1,30 @@
 ## Howdy!👋 Welcome to my GitHub page!
-I am a Software and Data Engineer with interest in AI Engineering and strong academic background.
+I am a backend engineer who builds data platforms in Berlin. At DKSR I work on a lakehouse build on Apache Iceberg (Lakekeeper REST catalog), Trino and Postgres. Before that I was building Spring Boot services with Java and ETL pipelines on AWS. In academia I used deep reinforcement learning to control behavior of physical systems.
 
 🎓 PhD in Physics @ Virginia Tech, USA (2021)
 
 ### 🛠 Tech Stack
 
-**Languages**: Java · Python · TypeScript · SQL · HCL · C++
+**Core**: Java · Python · TypeScript · SQL · Spring Boot
 
-**Data Engineering**: ETL · dbt · Airflow · PostgreSQL · Oracle · AWS Step Functions · Lakekeeper
+**Data**: Apache Iceberg · Lakekeeper · Trino · PostgreSQL · dbt · Airflow · Kafka
 
-**AI/ML**: PyTorch · TensorFlow · Deep Reinforcement Learning
+**Cloud & DevOps**: AWS Certified Developer — Associate ([DVA-C02](https://1drv.ms/b/c/d0f04742887e29ae/IQAK7jt3iGg9QZ8nc2wqXFWHAQU99mZEg3EFzuSfsUDXtRA?e=nHHfcE)) · Terraform · Docker  
 
-**Backend & Messaging**: Spring Boot · FastAPI · Liquibase · Kafka · RabbitMQ
+### 📌 Projects
 
-**Cloud & DevOps**: AWS Certified Developer — Associate ([DVA-C02](1drv.ms/b/c/d0f04742887e29ae/IQAK7jt3iGg9QZ8nc2wqXFWHAQU99mZEg3EFzuSfsUDXtRA?e=nHHfcE)) · Terraform · CDK · Docker · Gitlab CI/CD  
+| Project | What it shows |
+| --- | --- |
+| [Minecraft&nbsp;Serverless](https://github.com/RusFortunat/Minecraft-Serverless) | Want a high-end server, but don't want to pay for it 24/7? This one starts on-demand when the player connects and shut downs when it is idle. ECS Fargate + ETF, Terraform |
+| [Java&nbsp;neural&nbsp;net&nbsp;from&nbsp;scratch](https://github.com/RusFortunat/java_ML_library) | My very own neural network with backprop, AdamW, multi-threaded training, gradient-check tests, and 99.15% on MNIST |
+| [Intelligent&nbsp;Asteroids&nbsp;Shooter](https://github.com/RusFortunat/Intelligent-Asteroids-Shooter) | JavaFX game with a neural-net pilot trained by an evolutionary algorithm |
 
-### 📌 Featured Projects
+### Research
 
-- [**Intelligent Asteroid Shooter**](https://github.com/RusFortunat/Intelligent-Asteroids-Shooter): used evolutionary algorithms to train a neural network that controls spaceship to survive in asteroid field
-- [**Number guesser with AI**](https://github.com/RusFortunat/NumberGuessingWithAI): wrote my own neural network forward- and backwardpropagation in C++, trained the digits recognition with MNIST dataset (LeCun et al. 1999), and used the network to guess user's drawn input
+[Controlling dynamics of stochastic systems with deep RL](https://arxiv.org/abs/2502.18111) and
+[code](https://github.com/RusFortunat/coalescence_w_deepRL)
 
-### 📫 Reach me
-- LinkedIn: [ruslan-mukhamadiarov](https://www.linkedin.com/in/ruslan-mukhamadiarov/)
-- Email: ruslan.mukhamadiarov@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ruslan-mukhamadiarov/)
 
 
 The koi fishy size & prowess reflects my activity here. Credit goes to [yalongwastaken](https://github.com/yalongwastaken/git-koi/tree/main).
