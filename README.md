@@ -1,5 +1,5 @@
 ## Howdy!👋 Welcome to my GitHub page!
-I am a backend engineer who builds data platforms in Berlin. At DKSR I work on a lakehouse build on Apache Iceberg (Lakekeeper REST catalog), Trino and Postgres. Before that I was building Spring Boot services with Java and ETL pipelines on AWS. In academia I used deep reinforcement learning to control behavior of physical systems.
+I am a backend engineer who builds data platforms in Berlin. At DKSR I work on a lakehouse which is built on Apache Iceberg (Lakekeeper REST catalog), Trino and Postgres. Before that I was building Spring Boot services with Java and ETL pipelines on AWS. In academia I used deep reinforcement learning to control behavior of physical systems.
 
 🎓 PhD in Physics @ Virginia Tech, USA (2021)
 
@@ -15,7 +15,7 @@ I am a backend engineer who builds data platforms in Berlin. At DKSR I work on a
 
 | Project | Content |
 | --- | --- |
-| [Minecraft&nbsp;Serverless](https://github.com/RusFortunat/Minecraft-Serverless) | Want a high-end server, but don't want to pay for it 24/7? This one starts on-demand when the player connects and shut downs when it is idle. ECS Fargate + ETF, Terraform |
+| [Minecraft&nbsp;Serverless](https://github.com/RusFortunat/Minecraft-Serverless) | Want a high-end server, but don't want to pay for it 24/7? This one starts on-demand when the player connects and shuts downs when it is idle. ECS Fargate + EFS, Terraform |
 | [Java&nbsp;neural&nbsp;net&nbsp;from&nbsp;scratch](https://github.com/RusFortunat/java_ML_library) | My very own neural network with backprop, AdamW, multi-threaded training, gradient-check tests, and 99.15% on MNIST |
 | [Intelligent&nbsp;Asteroids&nbsp;Shooter](https://github.com/RusFortunat/Intelligent-Asteroids-Shooter) | JavaFX game with a neural-net pilot trained by an evolutionary algorithm |
 
