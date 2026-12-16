@@ -13,7 +13,7 @@ I am a backend engineer who builds data platforms in Berlin. At DKSR I work on a
 
 ### 📌 Projects
 
-| Project | What it shows |
+| Project | Content |
 | --- | --- |
 | [Minecraft&nbsp;Serverless](https://github.com/RusFortunat/Minecraft-Serverless) | Want a high-end server, but don't want to pay for it 24/7? This one starts on-demand when the player connects and shut downs when it is idle. ECS Fargate + ETF, Terraform |
 | [Java&nbsp;neural&nbsp;net&nbsp;from&nbsp;scratch](https://github.com/RusFortunat/java_ML_library) | My very own neural network with backprop, AdamW, multi-threaded training, gradient-check tests, and 99.15% on MNIST |
