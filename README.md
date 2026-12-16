@@ -24,6 +24,8 @@ I am a backend engineer who builds data platforms in Berlin. At DKSR I work on a
 [Controlling dynamics of stochastic systems with deep RL](https://arxiv.org/abs/2502.18111) and
 [code](https://github.com/RusFortunat/coalescence_w_deepRL)
 
+My [Google Scholar](https://scholar.google.com/citations?user=l7aJ9ZoAAAAJ&hl=en)
+
 ---
 
 The koi fishy size & prowess reflects my activity here. Credit goes to [yalongwastaken](https://github.com/yalongwastaken/git-koi/tree/main).
